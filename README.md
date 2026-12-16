@@ -30,7 +30,8 @@ https://github.com/user-attachments/assets/84d32f75-bed8-4c18-bf6c-9a9516541b3b
 
 *Actual Gantry interface, rendered with fictional printer data. Modern theme, 0.14 preview.*
 
-![Gantry promotional render: all your printers in one view](docs/renders/readme-dashboard-demo.png)
+<img width="1448" height="1086" alt="gantey" src="https://github.com/user-attachments/assets/40e6bda0-48ee-412d-b1bf-57d6c47d20fc" />
+
 
 *Gantry promotional render with demonstration job names. The current Modern main window appears above this render; menu-bar and Farm 0.14 previews appear below.*
 
